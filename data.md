@@ -27,8 +27,7 @@ This page is a full description of all dataformats that are supported by k3b-geo
 
 ## Introduction
 
-k3b-geoHelper's main purpose is handle points and regions of the world that can be shown in a map
-with points-of-interest.
+k3b-geoHelper's main purpose is to handle points and regions of the world that can be shown in a map.
 
 A **<a name='region'>region of the world</a>** usually has a
 
