@@ -244,19 +244,22 @@ If the symbol contains a colon ":" it is interpreted as a url. else as an id.
 * [&lt;poi](data#poi) id='x97' ... />
 * [&lt;poi](data#poi) ... >&lt;id>x97&lt;/id></poi>
 
+Note: In the sample files for the automated /k3b-geoHelper/src/test/resources/de/k3b/geo/io/[regressionTests/](https://github.com/k3b/k3b-geoHelper/blob/master/k3b-geoHelper/src/test/resources/de/k3b/geo/io/regressionTests/) 
+the id attribute contain the expected parsing result in [geo:-uri](data#geo) format.
+
 ### <a name='t'>t=time : that relates to the point</a>
 * [geo:](data#geo)...&t=2015-02-10T08:04:45Z&...
 * [&lt;gpx](data#gpx)>...&lt;time>2015-02-10T08:04:45.000Z&lt;/time>...
 * [&lt;kml](data#kml)>...&lt;when>2015-02-10T08:04:45.000Z&lt;/when>...
 * [&lt;poi](data#poi) t='2015-02-10T08:04:45Z' ... />
 
-time is in iso date format ISO8601.
+time is in [iso date format ISO8601](https://en.wikipedia.org/wiki/ISO_8601).
 
 example: if the poi represents a foto then the time corresponds to "when the photo was taken".
 
 For a list of different supported time formats see : time-parser junit-tests
 
-* /k3b-geoHelper/src/test/java/de.k3b.util[IsoDateTimeParserTests.java](https://github.com/k3b/k3b-geoHelper/blob/master/k3b-geoHelper/src/test/java/de/k3b/util/IsoDateTimeParserTests.java)
+* /k3b-geoHelper/src/test/java/de.k3b.util/[IsoDateTimeParserTests.java](https://github.com/k3b/k3b-geoHelper/blob/master/k3b-geoHelper/src/test/java/de/k3b/util/IsoDateTimeParserTests.java)
 
 ### <a name='geoUri'>geoUri=geoUri : (xml only) contains info in geo-uri format</a>
 * [&lt;poi](data#poi) geoUri='geo:0,0?q=179.345,-86.7890123(Name of the point)' />

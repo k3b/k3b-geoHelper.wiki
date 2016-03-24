@@ -1,0 +1,17 @@
+# History
+
+## v1.1.2
+
+* Changed Licence from gpl v3+ to Apache 2.0
+
+## v1.1.1
+
+* Seperate Standalone lib
+
+## [v0.3.3.150506](https://github.com/k3b/LocationMapViewer/releases/tag/v0.3.3.150506)
+
+* geo-uri support
+* file support gpx und kml
+* parse different flavours of ISO_8601 Date Formats
+* The Lib is a local sub project for https://github.com/k3b/LocationMapViewer/ and https://github.com/k3b/APhotoManager
+* Licence gpl v3+
