@@ -11,6 +11,7 @@ This page is a full description of all dataformats that are supported by k3b-geo
 	* [Geo uri](data#geo)
 	* [gpx-1.0 and gpx-1.1](data#gpx)
 	* [kml-2.2](data#kml)
+	* [wikimedia](data#wikimedia) that is used by web-apis of wikipedia and wikivoyage
 	* [poi](data#poi)
 * [Data Fields](data#data)
 	* [ll=lat,lon](data#ll) : Latitude(north), Longitude(east)
@@ -123,6 +124,32 @@ See also kml junit-regression-testdata
 
 * /k3b-geoHelper/src/test/resources/de/k3b/geo/io/regressionTests/[kml22.kml](https://github.com/k3b/k3b-geoHelper/blob/master/k3b-geoHelper/src/test/resources/de/k3b/geo/io/regressionTests/kml22.kml).
 
+### <a name='wikimedia'>wikimedia web-api-xml</a> file format
+
+This is the xml fileformat that
+is used by the web-apis of wikimedia, wikipedia, wikivoyage, ... .
+
+Example: this query asks the german wikivoyage.org for entries around "Las Palmas, Gran Canaria"
+
+* https://de.wikivoyage.org/w/api.php?action=query&format=xml&prop=coordinates|info|pageimages&inprop=url&piprop=thumbnail&generator=geosearch&ggscoord=28.12722|-15.43139&ggsradius=10000&ggslimit=5&pilimit=5
+
+In general wikimedia looks like this
+
+	<api ...><query><pages>
+		<page pageid='7445' title='Las_Palmas' touched='2015-02-10T08:04:45Z' fullurl='https://de.wikivoyage.org/wiki/Las_Palmas'>
+			<coordinates><co lat='52' lon='9'/></coordinates>
+			<thumbnail source='theIconUrl' width='50' height='38'/>
+		</page>
+	</pages></query></api>
+
+k3b-geoHelper will extract a poi-marker for every **page** element.
+
+For a complete list see [fields section](data#data).
+
+See also kml junit-regression-testdata
+
+* /k3b-geoHelper/src/test/resources/de/k3b/geo/io/regressionTests/[wikimedia.poi](https://github.com/k3b/k3b-geoHelper/blob/master/k3b-geoHelper/src/test/resources/de/k3b/geo/io/regressionTests/wikimedia.poi).
+
 ### k3b-s internal <a name='poi'>poi</a> xml format
 
 The k3b-geoHelper internally uses its own **poi xml format** to define a [visible region](data#region) and to describe [poi-marker details](data#marker).
@@ -152,6 +179,7 @@ It contains an example for each [dataformat](data#dataformats) that supports the
 * [&lt;gpx](data#gpx) version="1.0" >...&lt;wpt lat="179.345" lon="-86.7890123">...
 * [&lt;gpx](data#gpx) version="1.1" >...&lt;trkpt lat="179.345" lon="-86.7890123">...
 * [&lt;kml](data#kml)>...&lt;coordinates>-86.7890123,179.345&lt;/coordinates>...
+* [wikimedia: &lt;page](data#wikimedia)...&lt;co lat="-86.7890123" lon="179.345"/> ...
 * [&lt;poi](data#poi) ll='179.345,-86.7890123' ... />
 
 This field is used to define
@@ -171,6 +199,7 @@ note: GoogleMaps on android only understands "[geo:](data#geo)0,0?q=..."
 * [geo:](data#geo)?...&n=Name%20of%20the%20point&...
 * [&lt;gpx](data#gpx)>...&lt;name>name&lt;/name>...
 * [&lt;kml](data#kml)>...&lt;name>name&lt;/name>...
+* [wikimedia: &lt;page](data#wikimedia) title='name' ...> ... 
 * [&lt;poi](data#poi) n='Name of the point' ... />
 
 This field is used to define
@@ -216,7 +245,8 @@ This field is used to define
 * [geo:](data#geo)...&link=http://link/to/some/page.htm&...
 * [&lt;gpx](data#gpx) version="1.0" >...&lt;url>http://link/to/some/page.htm&lt;/url>...
 * [&lt;gpx](data#gpx) version="1.1" >...&lt;link href='http://link/to/some/page.htm' />...
-* [&lt;kml](data#kml)>...&lt;atom:link href="http://link/to/some/page.htm" />...
+* [&lt;kml](data#kml)>...&lt;atom:link href='http://link/to/some/page.htm' />...
+* [wikimedia: &lt;page](data#wikimedia) fullurl='http://link/to/some/page.htm' ...>... 
 * [&lt;poi](data#poi) link='file://sdcard/copy/test.htm' ... />
 
 any kind of url is possible. ie:
@@ -233,6 +263,7 @@ This field is used to define
 
 ### <a name='s'>s=symbol : symbol-id or url pointing to a symbol, preview-image, icon</a>
 * [geo:](data#geo)...&s=http://link/to/some/image.png&...
+* [wikimedia: &lt;page](data#wikimedia) ...>&lt;thumbnail source="http://link/to/some/image.png" />... 
 * [&lt;poi](data#poi) s='file://sdcard/copy/test.jpg' ... />
 
 any kind of url is possible.
@@ -241,6 +272,7 @@ If the symbol contains a colon ":" it is interpreted as a url. else as an id.
 
 ### <a name='id'>id=id : unique number or value identifying the point</a>.
 * [geo:](data#geo)...&id=42&...
+* [wikimedia: &lt;page](data#wikimedia) pageid='42' ...> ... 
 * [&lt;poi](data#poi) id='x97' ... />
 * [&lt;poi](data#poi) ... >&lt;id>x97&lt;/id></poi>
 
@@ -251,6 +283,7 @@ the id attribute contain the expected parsing result in [geo:-uri](data#geo) for
 * [geo:](data#geo)...&t=2015-02-10T08:04:45Z&...
 * [&lt;gpx](data#gpx)>...&lt;time>2015-02-10T08:04:45.000Z&lt;/time>...
 * [&lt;kml](data#kml)>...&lt;when>2015-02-10T08:04:45.000Z&lt;/when>...
+* [wikimedia: &lt;page](data#wikimedia) touched='2015-02-10T08:04:45.000Z' ...> ... 
 * [&lt;poi](data#poi) t='2015-02-10T08:04:45Z' ... />
 
 time is in [iso date format ISO8601](https://en.wikipedia.org/wiki/ISO_8601).

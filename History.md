@@ -1,5 +1,9 @@
 # History
 
+## v1.1.3
+
+* Added support for wikimedia-web-apis of wikipedia and wikivoyage
+
 ## v1.1.2
 
 * Changed Licence from gpl v3+ to Apache 2.0
