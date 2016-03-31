@@ -49,6 +49,7 @@ There are several possible <a name='formats'>dataformats</a> that k3b-geoHelper 
 * [geo uri](data#geo)-s
 * [gpx-1.0](data#gpx10) and [gpx-1.1](data#gpx) files
 * [kml-2.2](data#kml) files used by google
+* [wikimedia](data#wikimedia) that is used by web-apis of wikipedia and wikivoyage
 * [poi](data#poi) files, k3b-s internal xml format
 
 Here is a short introduction of the supported formats. You can find a more detailed description in the [fields section](data#data).
