@@ -6,11 +6,15 @@ A j2se geo support library that is compatible with Android
 
 * Current Release 
   * [![GitHub release](https://img.shields.io/github/release/k3b/k3b-geoHelper.svg?maxAge=2592000)](https://github.com/k3b/k3b-geoHelper/wiki/History)
-* Sourcecode 
-  * https://github.com/k3b/k3b-geoHelper/
+* Project
+  * [Sourcecoderepository (git via github)](https://github.com/k3b/k3b-geoHelper/)
+  * [Api documentation (javadoc)](http://k3b.github.io/k3b-geoHelper/javadoc/index.html)
+  * [Supported dataformats: ](https://github.com/k3b/k3b-geoHelper/wiki/data)
 * Last Release build 
   * [![Build Status](https://travis-ci.org/k3b/k3b-geoHelper.svg?branch=master)](https://travis-ci.org/k3b/k3b-geoHelper)
-* Automated Tests Code Coverage 
+* Unittests 
+  * [Test results (junit)](https://k3b.github.io/k3b-geoHelper/tests/index.html)
+  * [Test Codecoverage (jacoco)](https://k3b.github.io/k3b-geoHelper/codecoverage/index.html)
   * [![codecov](https://codecov.io/gh/k3b/k3b-geoHelper/branch/master/graph/badge.svg)](https://codecov.io/gh/k3b/k3b-geoHelper)
 
 ## Purpose
