@@ -147,7 +147,7 @@ k3b-geoHelper will extract a poi-marker for every **page** element.
 
 For a complete list see [fields section](data#data).
 
-See also kml junit-regression-testdata
+See also wikimedia junit-regression-testdata
 
 * /k3b-geoHelper/src/test/resources/de/k3b/geo/io/regressionTests/[wikimedia.poi](https://github.com/k3b/k3b-geoHelper/blob/master/k3b-geoHelper/src/test/resources/de/k3b/geo/io/regressionTests/wikimedia.poi).
 
