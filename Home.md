@@ -2,6 +2,19 @@
 
 A j2se geo support library that is compatible with Android
 
+## Status
+
+* Current Release 
+  * [![GitHub release](https://img.shields.io/github/release/k3b/k3b-geoHelper.svg?maxAge=2592000)](https://github.com/k3b/k3b-geoHelper/wiki/History)
+* Sourcecode 
+  * https://github.com/k3b/k3b-geoHelper/
+* Last Release build 
+  * [![Build Status](https://travis-ci.org/k3b/k3b-geoHelper.svg?branch=master)](https://travis-ci.org/k3b/k3b-geoHelper)
+* Automated Tests Code Coverage 
+  * [![codecov](https://codecov.io/gh/k3b/k3b-geoHelper/branch/master/graph/badge.svg)](https://codecov.io/gh/k3b/k3b-geoHelper)
+
+## Purpose
+
 * parse/format [geo-uri-s](https://github.com/k3b/k3b-geoHelper/wiki/data#geo) and geoarea-uri-s .
 	* Example uri: geo:53,10?q=(Hamburg)&z=8
 	* Java examples [GeoUriTests.java](https://github.com/k3b/k3b-geoHelper/blob/master/k3b-geoHelper/src/test/java/de/k3b/geo/io/GeoUriTests.java)
