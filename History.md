@@ -1,5 +1,15 @@
 # History
 
+## v1.1.4
+
+* minimal android geo consuming demo-project available at https://github.com/k3b/k3b-geoHelper/tree/master/demo-geoHelper
+* geo testclient available at https://github.com/k3b/k3b-geoHelper/tree/master/geo-testgui
+* Versioon v1.1.14 available for `build.gradle` on `jcenter` and `mavencentral` via 
+
+	dependencies {
+		compile 'com.github.k3b:k3b-geoHelper:v1.1.4'
+	}
+
 ## v1.1.3
 
 * Added support for wikimedia-web-apis of wikipedia and wikivoyage
