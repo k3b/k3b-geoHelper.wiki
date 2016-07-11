@@ -2,8 +2,8 @@
 
 This page lists android apps that support geo-uri-s. There are
 
-* geo-clients can ask other android service apps to view/send geo data by sending VIEW or SEND with a geo-uri
-* geo-services can respond to geo-uri-s send by a geo-client.
+* **geo-clients** can ask other android service apps to view/send geo data by sending VIEW or SEND with a geo-uri
+* **geo-services** can respond to geo-uri-s send by a geo-client.
 
 ##geo-clients##
 
@@ -28,7 +28,7 @@ This page lists android apps that support geo-uri-s. There are
 
 * [OsmAnd](https://github.com/osmandapp/Osmand) navigation app
 * Google Maps app
-* [LocationMapViewer](https://github.com/k3b/LocationMapViewer) show map near selected geo-uri (using [k3b-geoHelper lib](https://github.com/k3b/k3b-geoHelper/).
-* [A Photo Map](https://github.com/k3b/APhotoManager) show a map with markers for local photos near the geo-uri(using [k3b-geoHelper lib](https://github.com/k3b/k3b-geoHelper/).
-* [wikijourney](https://github.com/wikijourney/wikijourney_app) show Wikipedia- and Wikivoyage-articles near selected geo-uri(using [k3b-geoHelper lib](https://github.com/k3b/k3b-geoHelper/).
+* [LocationMapViewer](https://github.com/k3b/LocationMapViewer) show map near selected geo-uri (using [k3b-geoHelper lib](https://github.com/k3b/k3b-geoHelper/)).
+* [A Photo Map](https://github.com/k3b/APhotoManager) show a map with markers for local photos near the geo-uri(using [k3b-geoHelper lib](https://github.com/k3b/k3b-geoHelper/)).
+* [wikijourney](https://github.com/wikijourney/wikijourney_app) show Wikipedia- and Wikivoyage-articles near selected geo-uri(using [k3b-geoHelper lib](https://github.com/k3b/k3b-geoHelper/)).
 
