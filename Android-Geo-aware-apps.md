@@ -28,6 +28,8 @@ A Geo-Client can select a geografic coordinate  and ask a Geo-Service to do some
 
 ##geo-services##
 
+A Geo-Service receives a geografic coordinate from a Geo-Clientto and does something with it.
+
 * [OsmAnd](https://github.com/osmandapp/Osmand) navigation app: display a map near the selected coordinate.
 * Google Maps app: display a map near the selected coordinate.
 * [LocationMapViewer](https://github.com/k3b/LocationMapViewer) show map near selected geo-uri (using [k3b-geoHelper lib](https://github.com/k3b/k3b-geoHelper/)).
