@@ -1,24 +1,26 @@
 # Android Geo aware apps
 
-This page lists android apps that support geo-uri-s. There are
+This page lists android apps that support **geografic coordinates** (a.k.a. geo-uri-s). 
 
 * **geo-clients** can ask other android service apps to view/send geo data by sending VIEW or SEND with a geo-uri
 * **geo-services** can respond to geo-uri-s send by a geo-client.
 
 ##geo-clients##
 
-* [OsmAnd](https://github.com/osmandapp/Osmand) navigation app
-  * long-pressing in the map will create a marker. 
+A Geo-Client can select a geografic coordinate  and ask a Geo-Service to do something with it.
+
+* [OsmAnd](https://github.com/osmandapp/Osmand) navigation app: select a coordinate in the map and share/view it.
+  * long-press in the map will create a marker. 
   * select the newly created marker
   * press the share symbol. 
   * Select "geo:"
   * => a list of geo-apps is shown
-* [c:geo](http://www.cgeo.org/) geo caching app
+* [c:geo](http://www.cgeo.org/) geo caching app: select a geo-cache and share/view what is close to it.
   * open a geo-cache
   * select menu navigate
   * select other external app
   * => a list of geo-apps is shown
-* [A Photo Manager/Map](https://github.com/k3b/APhotoManager) a gallery for local photos
+* [A Photo Manager/Map](https://github.com/k3b/APhotoManager) a gallery for local photos: Select a photo with exif-geo infos and share/view what is close to it.
   * (multi-)select a photo in gallery / image-detail or mapview
   * Select Menu "More ..."
   * Select "View in external geo app"
@@ -26,8 +28,8 @@ This page lists android apps that support geo-uri-s. There are
 
 ##geo-services##
 
-* [OsmAnd](https://github.com/osmandapp/Osmand) navigation app
-* Google Maps app
+* [OsmAnd](https://github.com/osmandapp/Osmand) navigation app: display a map near the selected coordinate.
+* Google Maps app: display a map near the selected coordinate.
 * [LocationMapViewer](https://github.com/k3b/LocationMapViewer) show map near selected geo-uri (using [k3b-geoHelper lib](https://github.com/k3b/k3b-geoHelper/)).
 * [A Photo Map](https://github.com/k3b/APhotoManager) show a map with markers for local photos near the geo-uri(using [k3b-geoHelper lib](https://github.com/k3b/k3b-geoHelper/)).
 * [wikijourney](https://github.com/wikijourney/wikijourney_app) show Wikipedia- and Wikivoyage-articles near selected geo-uri(using [k3b-geoHelper lib](https://github.com/k3b/k3b-geoHelper/)).
