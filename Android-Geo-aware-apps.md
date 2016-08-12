@@ -31,8 +31,19 @@ A Geo-Client can select a geografic coordinate  and ask a Geo-Service to do some
 A Geo-Service receives a geografic coordinate from a Geo-Clientto and does something with it.
 
 * [OsmAnd](https://github.com/osmandapp/Osmand) navigation app: display a map near the selected coordinate.
+  * support to view geo: and http-online-mapservices (i.e. http://maps.google.com)
 * Google Maps app: display a map near the selected coordinate.
+  * support to view geo: and http-online-mapservices (i.e. http://maps.google.com)
 * [LocationMapViewer](https://github.com/k3b/LocationMapViewer) show map near selected geo-uri (using [k3b-geoHelper lib](https://github.com/k3b/k3b-geoHelper/)).
+  * support pick geo:
+  * [planed feature #10: support to view http-online-mapservices (i.e. http://maps.google.com)](https://github.com/k3b/LocationMapViewer/issues/10)
 * [A Photo Map](https://github.com/k3b/APhotoManager) show a map with markers for local photos near the geo-uri(using [k3b-geoHelper lib](https://github.com/k3b/k3b-geoHelper/)).
+  * support pick geo:
+  * [planed feature #58: support to view http-online-mapservices (i.e. http://maps.google.com)](https://github.com/k3b/APhotoManager/issues/58)
 * [wikijourney](https://github.com/wikijourney/wikijourney_app) show Wikipedia- and Wikivoyage-articles near selected geo-uri(using [k3b-geoHelper lib](https://github.com/k3b/k3b-geoHelper/)).
 
+# How to implement
+
+![Android-View-geo-Workflow](Android-View-geo-Workflow.png)
+
+![Android-Pick-geo-Workflow](Android-Pick-geo-Workflow.png)

@@ -88,7 +88,7 @@ Note: Currently GoogleMaps for android supports "geo:0,0?q=52.366667,9.716667(Ha
 
 * java api
   * interface [IGeoPointInfo](http://static.javadoc.io/com.github.k3b/k3b-geoHelper/1.1.4/de/k3b/geo/api/IGeoPointInfo.html)
-  * class [GeoPointDto#setLongitude(double)](http://static.javadoc.io/com.github.k3b/k3b-geoHelper/1.1.4/de/k3b/geo/api/GeoPointDto.html) implements [IGeoPointInfo](http://static.javadoc.io/com.github.k3b/k3b-geoHelper/1.1.4/de/k3b/geo/api/IGeoPointInfo.html)
+  * class [GeoPointDto](http://static.javadoc.io/com.github.k3b/k3b-geoHelper/1.1.4/de/k3b/geo/api/GeoPointDto.html) implements [IGeoPointInfo](http://static.javadoc.io/com.github.k3b/k3b-geoHelper/1.1.4/de/k3b/geo/api/IGeoPointInfo.html)
   * [de.k3b.geo.api.IGeoPointInfo GeoUri#fromUri(java.lang.String)](http://static.javadoc.io/com.github.k3b/k3b-geoHelper/1.1.4/de/k3b/geo/io/GeoUri.html#fromUri(java.lang.String))
   * [java.lang.String GeoUri#toUriString(de.k3b.geo.api.IGeoPointInfo)](http://static.javadoc.io/com.github.k3b/k3b-geoHelper/1.1.4/de/k3b/geo/io/GeoUri.html#toUriString(de.k3b.geo.api.IGeoPointInfo))
 
@@ -181,7 +181,7 @@ This paragraph lists the fields currently supported by k3b-geoHelper.
 
 * java 
   * interface [IGeoPointInfo](http://static.javadoc.io/com.github.k3b/k3b-geoHelper/1.1.4/de/k3b/geo/api/IGeoPointInfo.html)
-  * class [GeoPointDto#setLongitude(double)](http://static.javadoc.io/com.github.k3b/k3b-geoHelper/1.1.4/de/k3b/geo/api/GeoPointDto.html) implements [IGeoPointInfo](http://static.javadoc.io/com.github.k3b/k3b-geoHelper/1.1.4/de/k3b/geo/api/IGeoPointInfo.html)
+  * class [GeoPointDto](http://static.javadoc.io/com.github.k3b/k3b-geoHelper/1.1.4/de/k3b/geo/api/GeoPointDto.html) implements [IGeoPointInfo](http://static.javadoc.io/com.github.k3b/k3b-geoHelper/1.1.4/de/k3b/geo/api/IGeoPointInfo.html)
 
 It contains an example for each [dataformat](data#dataformats) that supports the current field.
 
