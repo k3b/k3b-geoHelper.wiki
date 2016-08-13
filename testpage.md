@@ -9,7 +9,6 @@
 * https://www.openstreetmap.org/?#map=14/52.3773/9.7255
 * https://www.openstreetmap.org/#map=14/52.3773/9.7255
 * https://www.openstreetmap.org/#14/52.3773/9.7255
-* https://www.openstreetmap.de/karte/#14/52.3773/9.7255
 * https://wego.here.com/?map=52.3773,9.7255,14
 * https://www.here.com/?map=52.3773,9.7255,14
 * https://share.here.com/52.3773,9.7255,14
