@@ -1,4 +1,4 @@
-#k3b-geoHelper v1.1.3 library
+#k3b-geoHelper v1.1.5 library
 
 A j2se geo support library that is compatible with Android
 
@@ -37,22 +37,11 @@ For more details see [supported data formats](https://github.com/k3b/k3b-geoHelp
 
 ##Usage (with gradle)##
 
-Add repository to root build.gradle at the end of repositories:
-
-	allprojects {
-		repositories {
-			...
-			maven { url "https://jitpack.io" }
-		}
-	}
-
 Add dependencies to local build.gradle
 
 	dependencies {
-		compile 'com.github.k3b:k3b-geoHelper:v1.1.3'
+		compile 'com.github.k3b:k3b-geoHelper:v1.1.5'
 	}
-
-for details see https://jitpack.io/
 
 ##Dependencies##
 

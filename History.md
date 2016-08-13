@@ -1,5 +1,9 @@
 # History
 
+## v1.1.5
+
+* [#2 parse http(s) urls of maps.google.com, Openstreetmap and other mapproviders](https://github.com/k3b/k3b-geoHelper/issues/3)
+
 ## v1.1.4
 
 * minimal android geo consuming demo-project available at https://github.com/k3b/k3b-geoHelper/tree/master/demo-geoHelper

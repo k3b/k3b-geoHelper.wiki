@@ -87,10 +87,10 @@ In other words
 Note: Currently GoogleMaps for android supports "geo:0,0?q=52.366667,9.716667(Hannover)" but not "geo:52.366667,9.716667?q=(Hannover)"
 
 * java api
-  * interface [IGeoPointInfo](http://static.javadoc.io/com.github.k3b/k3b-geoHelper/1.1.4/de/k3b/geo/api/IGeoPointInfo.html)
-  * class [GeoPointDto](http://static.javadoc.io/com.github.k3b/k3b-geoHelper/1.1.4/de/k3b/geo/api/GeoPointDto.html) implements [IGeoPointInfo](http://static.javadoc.io/com.github.k3b/k3b-geoHelper/1.1.4/de/k3b/geo/api/IGeoPointInfo.html)
-  * [de.k3b.geo.api.IGeoPointInfo GeoUri#fromUri(java.lang.String)](http://static.javadoc.io/com.github.k3b/k3b-geoHelper/1.1.4/de/k3b/geo/io/GeoUri.html#fromUri(java.lang.String))
-  * [java.lang.String GeoUri#toUriString(de.k3b.geo.api.IGeoPointInfo)](http://static.javadoc.io/com.github.k3b/k3b-geoHelper/1.1.4/de/k3b/geo/io/GeoUri.html#toUriString(de.k3b.geo.api.IGeoPointInfo))
+  * interface [IGeoPointInfo](http://static.javadoc.io/com.github.k3b/k3b-geoHelper/1.1.5/de/k3b/geo/api/IGeoPointInfo.html)
+  * class [GeoPointDto](http://static.javadoc.io/com.github.k3b/k3b-geoHelper/1.1.5/de/k3b/geo/api/GeoPointDto.html) implements [IGeoPointInfo](http://static.javadoc.io/com.github.k3b/k3b-geoHelper/1.1.5/de/k3b/geo/api/IGeoPointInfo.html)
+  * [de.k3b.geo.api.IGeoPointInfo GeoUri#fromUri(java.lang.String)](http://static.javadoc.io/com.github.k3b/k3b-geoHelper/1.1.5/de/k3b/geo/io/GeoUri.html#fromUri(java.lang.String))
+  * [java.lang.String GeoUri#toUriString(de.k3b.geo.api.IGeoPointInfo)](http://static.javadoc.io/com.github.k3b/k3b-geoHelper/1.1.5/de/k3b/geo/io/GeoUri.html#toUriString(de.k3b.geo.api.IGeoPointInfo))
 
 
 See also: gero-uri junit-tests
@@ -180,8 +180,8 @@ See also poi junit-regression-testdata
 This paragraph lists the fields currently supported by k3b-geoHelper.
 
 * java 
-  * interface [IGeoPointInfo](http://static.javadoc.io/com.github.k3b/k3b-geoHelper/1.1.4/de/k3b/geo/api/IGeoPointInfo.html)
-  * class [GeoPointDto](http://static.javadoc.io/com.github.k3b/k3b-geoHelper/1.1.4/de/k3b/geo/api/GeoPointDto.html) implements [IGeoPointInfo](http://static.javadoc.io/com.github.k3b/k3b-geoHelper/1.1.4/de/k3b/geo/api/IGeoPointInfo.html)
+  * interface [IGeoPointInfo](http://static.javadoc.io/com.github.k3b/k3b-geoHelper/1.1.5/de/k3b/geo/api/IGeoPointInfo.html)
+  * class [GeoPointDto](http://static.javadoc.io/com.github.k3b/k3b-geoHelper/1.1.5/de/k3b/geo/api/GeoPointDto.html) implements [IGeoPointInfo](http://static.javadoc.io/com.github.k3b/k3b-geoHelper/1.1.5/de/k3b/geo/api/IGeoPointInfo.html)
 
 It contains an example for each [dataformat](data#dataformats) that supports the current field.
 
@@ -194,10 +194,10 @@ It contains an example for each [dataformat](data#dataformats) that supports the
 * [wikimedia: &lt;page](data#wikimedia)...&lt;co lat="-86.7890123" lon="179.345"/> ...
 * [&lt;poi](data#poi) ll='179.345,-86.7890123' ... />
 * java 
-  * [double IGeoPointInfo#getLatitude()](http://static.javadoc.io/com.github.k3b/k3b-geoHelper/1.1.4/de/k3b/geo/api/IGeoPointInfo.html#getLatitude())
-  * [double IGeoPointInfo#getLongitude()](http://static.javadoc.io/com.github.k3b/k3b-geoHelper/1.1.4/de/k3b/geo/api/IGeoPointInfo.html#getLongitude())
-  * [GeoPointDto#setLatitude(double)](http://static.javadoc.io/com.github.k3b/k3b-geoHelper/1.1.4/de/k3b/geo/api/GeoPointDto.html#setLatitude(double))
-  * [GeoPointDto#setLongitude(double)](http://static.javadoc.io/com.github.k3b/k3b-geoHelper/1.1.4/de/k3b/geo/api/GeoPointDto.html#setLongitude(double))
+  * [double IGeoPointInfo#getLatitude()](http://static.javadoc.io/com.github.k3b/k3b-geoHelper/1.1.5/de/k3b/geo/api/IGeoPointInfo.html#getLatitude())
+  * [double IGeoPointInfo#getLongitude()](http://static.javadoc.io/com.github.k3b/k3b-geoHelper/1.1.5/de/k3b/geo/api/IGeoPointInfo.html#getLongitude())
+  * [GeoPointDto#setLatitude(double)](http://static.javadoc.io/com.github.k3b/k3b-geoHelper/1.1.5/de/k3b/geo/api/GeoPointDto.html#setLatitude(double))
+  * [GeoPointDto#setLongitude(double)](http://static.javadoc.io/com.github.k3b/k3b-geoHelper/1.1.5/de/k3b/geo/api/GeoPointDto.html#setLongitude(double))
 
 This field is used to define
 
@@ -219,8 +219,8 @@ note: GoogleMaps on android only understands "[geo:](data#geo)0,0?q=..."
 * [wikimedia: &lt;page](data#wikimedia) title='name' ...> ... 
 * [&lt;poi](data#poi) n='Name of the point' ... />
 * java 
-  * [java.lang.String IGeoPointInfo#getName()](http://static.javadoc.io/com.github.k3b/k3b-geoHelper/1.1.4/de/k3b/geo/api/IGeoPointInfo.html#getName())
-  * [GeoPointDto#setName(java.lang.String)](http://static.javadoc.io/com.github.k3b/k3b-geoHelper/1.1.4/de/k3b/geo/api/GeoPointDto.html#setName(java.lang.String))
+  * [java.lang.String IGeoPointInfo#getName()](http://static.javadoc.io/com.github.k3b/k3b-geoHelper/1.1.5/de/k3b/geo/api/IGeoPointInfo.html#getName())
+  * [GeoPointDto#setName(java.lang.String)](http://static.javadoc.io/com.github.k3b/k3b-geoHelper/1.1.5/de/k3b/geo/api/GeoPointDto.html#setName(java.lang.String))
 
 This field is used to define
 
@@ -237,8 +237,8 @@ note: GoogleMaps on android only understands "[geo:](data#geo)0,0?q=179.345,-86.
 * [&lt;kml](data#kml)>...&lt;description>Some Text that describes the point&lt;/description>...
 * [&lt;poi](data#poi) d='Some Text that describes the point' ... />
 * java 
-  * [java.lang.String IGeoPointInfo#getDescription()](http://static.javadoc.io/com.github.k3b/k3b-geoHelper/1.1.4/de/k3b/geo/api/IGeoPointInfo.html#getDescription())
-  * [GeoPointDto#setDescription(java.lang.String)](http://static.javadoc.io/com.github.k3b/k3b-geoHelper/1.1.4/de/k3b/geo/api/GeoPointDto.html#setDescription(java.lang.String))
+  * [java.lang.String IGeoPointInfo#getDescription()](http://static.javadoc.io/com.github.k3b/k3b-geoHelper/1.1.5/de/k3b/geo/api/IGeoPointInfo.html#getDescription())
+  * [GeoPointDto#setDescription(java.lang.String)](http://static.javadoc.io/com.github.k3b/k3b-geoHelper/1.1.5/de/k3b/geo/api/GeoPointDto.html#setDescription(java.lang.String))
 
 This field is used to define
 
@@ -248,9 +248,9 @@ This field is used to define
 * [geo:](data#geo)...&z=8&...
 * [&lt;poi](data#poi) z='8' ... />
 * java 
-  * [int IGeoPointInfo#getZoomMin()](http://static.javadoc.io/com.github.k3b/k3b-geoHelper/1.1.4/de/k3b/geo/api/IGeoPointInfo.html#getZoomMin())
-  * [GeoPointDto#setZoomMin(int)](http://static.javadoc.io/com.github.k3b/k3b-geoHelper/1.1.4/de/k3b/geo/api/GeoPointDto.html#setZoomMin(int))
-  * [IGeoPointInfo#NO_ZOOM](http://static.javadoc.io/com.github.k3b/k3b-geoHelper/1.1.4/de/k3b/geo/api/IGeoPointInfo.html#NO_ZOOM)
+  * [int IGeoPointInfo#getZoomMin()](http://static.javadoc.io/com.github.k3b/k3b-geoHelper/1.1.5/de/k3b/geo/api/IGeoPointInfo.html#getZoomMin())
+  * [GeoPointDto#setZoomMin(int)](http://static.javadoc.io/com.github.k3b/k3b-geoHelper/1.1.5/de/k3b/geo/api/GeoPointDto.html#setZoomMin(int))
+  * [IGeoPointInfo#NO_ZOOM](http://static.javadoc.io/com.github.k3b/k3b-geoHelper/1.1.5/de/k3b/geo/api/IGeoPointInfo.html#NO_ZOOM)
 
 Value 0..18 or -1 if there is no value
 
@@ -268,9 +268,9 @@ This field is used to define
 * [geo:](data#geo)...&z=8&z2=12...
 * [&lt;poi](data#poi) z='8' z2='12' ... />
 * java 
-  * [int IGeoPointInfo#getZoomMax()](http://static.javadoc.io/com.github.k3b/k3b-geoHelper/1.1.4/de/k3b/geo/api/IGeoPointInfo.html#getZoomMax())
-  * [GeoPointDto#setZoomMax(int)](http://static.javadoc.io/com.github.k3b/k3b-geoHelper/1.1.4/de/k3b/geo/api/GeoPointDto.html#setZoomMax(int))
-  * [IGeoPointInfo#NO_ZOOM](http://static.javadoc.io/com.github.k3b/k3b-geoHelper/1.1.4/de/k3b/geo/api/IGeoPointInfo.html#NO_ZOOM)
+  * [int IGeoPointInfo#getZoomMax()](http://static.javadoc.io/com.github.k3b/k3b-geoHelper/1.1.5/de/k3b/geo/api/IGeoPointInfo.html#getZoomMax())
+  * [GeoPointDto#setZoomMax(int)](http://static.javadoc.io/com.github.k3b/k3b-geoHelper/1.1.5/de/k3b/geo/api/GeoPointDto.html#setZoomMax(int))
+  * [IGeoPointInfo#NO_ZOOM](http://static.javadoc.io/com.github.k3b/k3b-geoHelper/1.1.5/de/k3b/geo/api/IGeoPointInfo.html#NO_ZOOM)
 
 ### <a name='link'>link=link : url pointing to additional informations</a>
 * [geo:](data#geo)...&link=http://link/to/some/page.htm&...
@@ -280,8 +280,8 @@ This field is used to define
 * [wikimedia: &lt;page](data#wikimedia) fullurl='http://link/to/some/page.htm' ...>... 
 * [&lt;poi](data#poi) link='file://sdcard/copy/test.htm' ... />
 * java 
-  * [java.lang.String IGeoPointInfo#getLink()](http://static.javadoc.io/com.github.k3b/k3b-geoHelper/1.1.4/de/k3b/geo/api/IGeoPointInfo.html#getLink())
-  * [GeoPointDto#setLink(java.lang.String)](http://static.javadoc.io/com.github.k3b/k3b-geoHelper/1.1.4/de/k3b/geo/api/GeoPointDto.html#setLink(java.lang.String))
+  * [java.lang.String IGeoPointInfo#getLink()](http://static.javadoc.io/com.github.k3b/k3b-geoHelper/1.1.5/de/k3b/geo/api/IGeoPointInfo.html#getLink())
+  * [GeoPointDto#setLink(java.lang.String)](http://static.javadoc.io/com.github.k3b/k3b-geoHelper/1.1.5/de/k3b/geo/api/GeoPointDto.html#setLink(java.lang.String))
 
 any kind of url is possible. ie:
 
@@ -300,8 +300,8 @@ This field is used to define
 * [wikimedia: &lt;page](data#wikimedia) ...>&lt;thumbnail source="http://link/to/some/image.png" />... 
 * [&lt;poi](data#poi) s='file://sdcard/copy/test.jpg' ... />
 * java 
-  * [java.lang.String IGeoPointInfo#getSymbol()](http://static.javadoc.io/com.github.k3b/k3b-geoHelper/1.1.4/de/k3b/geo/api/IGeoPointInfo.html#getSymbol())
-  * [GeoPointDto#setSymbol(java.lang.String)](http://static.javadoc.io/com.github.k3b/k3b-geoHelper/1.1.4/de/k3b/geo/api/GeoPointDto.html#setSymbol(java.lang.String))
+  * [java.lang.String IGeoPointInfo#getSymbol()](http://static.javadoc.io/com.github.k3b/k3b-geoHelper/1.1.5/de/k3b/geo/api/IGeoPointInfo.html#getSymbol())
+  * [GeoPointDto#setSymbol(java.lang.String)](http://static.javadoc.io/com.github.k3b/k3b-geoHelper/1.1.5/de/k3b/geo/api/GeoPointDto.html#setSymbol(java.lang.String))
 
 any kind of url is possible.
 
@@ -313,8 +313,8 @@ If the symbol contains a colon ":" it is interpreted as a url. else as an id.
 * [&lt;poi](data#poi) id='x97' ... />
 * [&lt;poi](data#poi) ... >&lt;id>x97&lt;/id></poi>
 * java 
-  * [java.lang.String IGeoPointInfo#getId()](http://static.javadoc.io/com.github.k3b/k3b-geoHelper/1.1.4/de/k3b/geo/api/IGeoPointInfo.html#getId())
-  * [GeoPointDto#setId(java.lang.String)](http://static.javadoc.io/com.github.k3b/k3b-geoHelper/1.1.4/de/k3b/geo/api/GeoPointDto.html#setId(java.lang.String))
+  * [java.lang.String IGeoPointInfo#getId()](http://static.javadoc.io/com.github.k3b/k3b-geoHelper/1.1.5/de/k3b/geo/api/IGeoPointInfo.html#getId())
+  * [GeoPointDto#setId(java.lang.String)](http://static.javadoc.io/com.github.k3b/k3b-geoHelper/1.1.5/de/k3b/geo/api/GeoPointDto.html#setId(java.lang.String))
 
 Note: In the sample files for the automated /k3b-geoHelper/src/test/resources/de/k3b/geo/io/[regressionTests/](https://github.com/k3b/k3b-geoHelper/blob/master/k3b-geoHelper/src/test/resources/de/k3b/geo/io/regressionTests/) 
 the id attribute contain the expected parsing result in [geo:-uri](data#geo) format.
@@ -326,8 +326,8 @@ the id attribute contain the expected parsing result in [geo:-uri](data#geo) for
 * [wikimedia: &lt;page](data#wikimedia) touched='2015-02-10T08:04:45.000Z' ...> ... 
 * [&lt;poi](data#poi) t='2015-02-10T08:04:45Z' ... />
 * java 
-  * [java.util.Date IGeoPointInfo#getTimeOfMeasurement()](http://static.javadoc.io/com.github.k3b/k3b-geoHelper/1.1.4/de/k3b/geo/api/IGeoPointInfo.html#getTimeOfMeasurement())
-  * [GeoPointDto#setTimeOfMeasurement(java.util.Date)](http://static.javadoc.io/com.github.k3b/k3b-geoHelper/1.1.4/de/k3b/geo/api/GeoPointDto.html#setTimeOfMeasurement(java.util.Date))
+  * [java.util.Date IGeoPointInfo#getTimeOfMeasurement()](http://static.javadoc.io/com.github.k3b/k3b-geoHelper/1.1.5/de/k3b/geo/api/IGeoPointInfo.html#getTimeOfMeasurement())
+  * [GeoPointDto#setTimeOfMeasurement(java.util.Date)](http://static.javadoc.io/com.github.k3b/k3b-geoHelper/1.1.5/de/k3b/geo/api/GeoPointDto.html#setTimeOfMeasurement(java.util.Date))
 
 time is in [iso date format ISO8601](https://en.wikipedia.org/wiki/ISO_8601).
 
