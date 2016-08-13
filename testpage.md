@@ -2,6 +2,8 @@
 
 different map provider url-s pointing to Germany Hannover Main Railwaystation
 
+<a href='geo:52.3773,9.7362?z=14'>geo:52.3773,9.7362?z=14</a>
+
 * <a href='geo:52.3773,9.7362?z=14'>geo:52.3773,9.7362?z=14</a>
 * http://maps.google.com/maps?q=loc:52.3773,9.7362(theName)
 * https://maps.google.de/maps?q=loc:52.3773,9.7362(theName)
