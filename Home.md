@@ -16,6 +16,7 @@ A j2se geo support library that is compatible with Android
   * [Test results (junit)](https://k3b.github.io/k3b-geoHelper/tests/index.html)
   * [Test Codecoverage (jacoco)](https://k3b.github.io/k3b-geoHelper/codecoverage/index.html)
   * [![codecov](https://codecov.io/gh/k3b/k3b-geoHelper/branch/master/graph/badge.svg)](https://codecov.io/gh/k3b/k3b-geoHelper)
+  * Code quality [![Codacy Badge](https://api.codacy.com/project/badge/Grade/0d3f1717026c429bb02c04ad8b7ed76d)](https://www.codacy.com/app/klaus3b-github/k3b-geoHelper?utm_source=github.com&amp;utm_medium=referral&amp;utm_content=k3b/k3b-geoHelper&amp;utm_campaign=Badge_Grade)
 * Licence
   * [<img src="https://img.shields.io/github/license/k3b/k3b-geoHelper.svg"></img>](https://github.com/k3b/k3b-geoHelper/blob/master/LICENSE)
 
