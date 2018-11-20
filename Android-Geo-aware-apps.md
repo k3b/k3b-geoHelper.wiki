@@ -25,6 +25,7 @@ A Geo-Client can select a geografic coordinate  and ask a Geo-Service to do some
   * Select Menu "More ..."
   * Select "View in external geo app"
   * => a list of geo-apps is shown
+* [Acastus Photon](https://github.com/gjedeer/Acastus) translates a postal adress to a geographic cordinate that can be shown in a map.
 
 ##geo-services##
 
