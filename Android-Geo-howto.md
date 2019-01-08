@@ -99,3 +99,42 @@ GEOClientActivity .java : wants to "view geo"
 	
 
 ![Android-Pick-geo-Workflow](Android-Pick-geo-Workflow.png)
+
+Here is example geo-picker-client code that asks for geo data:
+
+    private static final int GEO_RESULT_ID = 572;
+	
+    public void showGeoPicker() {
+        final Intent intent = new Intent();
+        intent.setAction(Intent.ACTION_PICK);
+        intent.setData(Uri.parse("geo:"));
+		
+        // optional: show user defined title in picker
+		// intent.putExtra(EXTRA_TITLE, getString(R.string.geo_picker_title));
+
+        try {
+            startActivityForResult(Intent.createChooser(intent, getString(R.string.geo_edit_menu_title)), GEO_RESULT_ID);
+            // this.startActivityForResult(intent, GEO_RESULT_ID);
+        } catch (ActivityNotFoundException ex) {
+            Toast.makeText(this, R.string.geo_picker_err_not_found,Toast.LENGTH_LONG).show();
+        }
+    }
+
+    /**
+     * Call back from sub-activities.
+     */
+    @Override
+    protected void onActivityResult(final int requestCode,
+                                    final int resultCode, final Intent intent) {
+        super.onActivityResult(requestCode, resultCode, intent);
+
+        switch (requestCode) {
+            case GEO_RESULT_ID:
+				String pickedGeoUri = (intent != null) ? intent.getData() : null;
+                onGeoChanged(pickedGeoUri);
+                break;
+            default:break;
+        }
+    }
+
+ 
