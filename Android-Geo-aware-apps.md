@@ -43,4 +43,4 @@ A Geo-Service receives a geografic coordinate from a Geo-Clientto and does somet
   * [#58: support to view http-online-mapservices (i.e. http://maps.google.com)](https://github.com/k3b/APhotoManager/issues/58)
 * [wikijourney](https://github.com/wikijourney/wikijourney_app) show Wikipedia- and Wikivoyage-articles near selected geo-uri(using [k3b-geoHelper lib](https://github.com/k3b/k3b-geoHelper/)).
 * [Acastus Photon](https://github.com/gjedeer/Acastus) translates a postal adress to a geographic cordinate that can be shown in a map.
-  * [planed feature #2: Serve as geo-picker](https://github.com/gjedeer/Acastus/issues/2)
+  * [Feature#2: Also works as a geo-picker](https://github.com/gjedeer/Acastus/issues/2)
