@@ -1,4 +1,13 @@
-# History
+# History of k3b-geoHelper
+
+## v1.1.6 (not released yet)
+
+* #4: kml-import: Add symbol-support (<IconStyle><href>... + <Placemark><styleUrl>)
+* gpx-import: added Symbol (<sym>...</sym>)
+* wikipedia-import: added Description (<extract>...</extract>)
+* poi-import: description can be either  <poi d='...' /> or <poi><d>...</d></üoi>
+* #5: added support for export to kml/kml.zip/kmz/gpx/gpx.zip/gpz/poi/poz file format. (kmz=kml in zip, gpz=gpx in zip)
+* #6: Sub-Project geo to wikipedia kml 
 
 ## v1.1.5
 

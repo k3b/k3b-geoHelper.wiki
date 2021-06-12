@@ -237,6 +237,8 @@ note: GoogleMaps on android only understands "[geo:](data#geo)0,0?q=179.345,-86.
 * [&lt;kml](data#kml)>...&lt;description>Some Text that describes the point&lt;/description>...
 * [wikimedia: &lt;page](data#wikimedia)>...&lt;extract>Some Text that describes the point&lt;/extract>...
 * [&lt;poi](data#poi) d='Some Text that describes the point' ... />
+* [&lt;poi](data#poi) >&lt;d>Some Text that describes the point&lt;/d>&lt;/poi>
+
 * java 
   * [java.lang.String IGeoPointInfo#getDescription()](http://static.javadoc.io/com.github.k3b/k3b-geoHelper/1.1.5/de/k3b/geo/api/IGeoPointInfo.html#getDescription())
   * [GeoPointDto#setDescription(java.lang.String)](http://static.javadoc.io/com.github.k3b/k3b-geoHelper/1.1.5/de/k3b/geo/api/GeoPointDto.html#setDescription(java.lang.String))
