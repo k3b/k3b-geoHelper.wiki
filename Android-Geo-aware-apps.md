@@ -29,7 +29,7 @@ A Geo-Client can select a geografic coordinate  and ask a Geo-Service to do some
 
 ##geo-services##
 
-A Geo-Service receives a geografic coordinate from a Geo-Clientto and does something with it.
+A Geo-Service receives a geografic coordinate from a Geo-Client and does something with it.
 
 * [OsmAnd](https://github.com/osmandapp/Osmand) navigation app: display a map near the selected coordinate.
   * support to view geo: and http-online-mapservices (i.e. http://maps.google.com)
