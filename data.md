@@ -101,6 +101,7 @@ See also: gero-uri junit-tests
 
 [gpx-1.0](http://www.topografix.com/GPX/1/0/) and [gpx-1.1](http://www.topografix.com/GPX/1/1/) is a
 standard xml fileformat to describe one ore more [geografic points of interest](data#marker).
+gpz means gpx in zip file.
 
 In general gpx xml looks like this:
 
@@ -118,7 +119,7 @@ See also gpx junit-regression-testdata
 ### <a name='kml'>kml-2.2</a> xml file format
 
 [kml](https://developers.google.com/kml/documentation/kmlreference?csw=1) is the xml fileformat that
-is used by google.
+is used by google. kmz means kml in zip file.
 
 In general kml looks like this
 
@@ -161,6 +162,7 @@ See also wikimedia junit-regression-testdata
 ### k3b-s internal <a name='poi'>poi</a> xml format
 
 The k3b-geoHelper internally uses its own **poi xml format** to define a [visible region](data#region) and to describe [poi-marker details](data#marker).
+poz means poi in zip file.
 
 Most [geo uri](data#geo) parameters correspond to a xml-attribute with the same name.
 
