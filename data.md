@@ -23,7 +23,7 @@ This page is a full description of all dataformats that are supported by k3b-geo
 	* [s=symbol](data#s) : symbol-id or url pointing to a symbol, preview-image, icon
 	* [id=id](data#id) : unique number or value identifying the point.
 	* [t=time](data#t) : that relates to the point
-	* [geoUri](data#geoUri) : (xml only) contains info in geo-uri format
+	* [geoUri](data#geoUri) : (xml only) contains info in geo-uri or various http(s)-geo-url formats
 	* [infer=1](data#infer) : (xml with geoUri only) try to infer lat,lon and name from description
 
 ## Introduction
@@ -342,8 +342,10 @@ For a list of different supported time formats see : time-parser junit-tests
 
 * /k3b-geoHelper/src/test/java/de.k3b.util/[IsoDateTimeParserTests.java](https://github.com/k3b/k3b-geoHelper/blob/master/k3b-geoHelper/src/test/java/de/k3b/util/IsoDateTimeParserTests.java)
 
-### <a name='geoUri'>geoUri=geoUri : (xml only) contains info in geo-uri format</a>
+### <a name='geoUri'>geoUri=geoUri : (xml only) contains info in geo-uri or various http(s)-geo-url formats</a>
 * [&lt;poi](data#poi) geoUri='geo:0,0?q=179.345,-86.7890123(Name of the point)' />
+* varios http(s)-url-formats for maps.google.com, www.openstreetmap.org, www.here.com, www.yandex.com
+  * For examples see junit-regression-testdata at /k3b-geoHelper/src/test/resources/de/k3b/geo/io/regressionTests/[https-mapservice-urls.xml](https://github.com/k3b/k3b-geoHelper/blob/master/k3b-geoHelper/src/test/resources/de/k3b/geo/io/regressionTests/https-mapservice-urls.xml) 
 
 This way you can use [geo uris](data#geo) in xml.
 
