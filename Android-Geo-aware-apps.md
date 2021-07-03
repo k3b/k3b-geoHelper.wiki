@@ -5,7 +5,7 @@ This page lists android apps that support **geografic coordinates** (a.k.a. geo-
 * **geo-clients** can ask other android service apps to view/send geo data by sending VIEW or SEND with a geo-uri
 * **geo-services** can respond to geo-uri-s send by a geo-client.
 
-##geo-clients##
+## geo-clients ##
 
 A Geo-Client can select a geografic coordinate  and ask a Geo-Service to do something with it.
 
@@ -29,7 +29,7 @@ A Geo-Client can select a geografic coordinate  and ask a Geo-Service to do some
 * [LocationShare](https://github.com/pR0Ps/LocationShare) share your current location.
 * [OpenLinkWith](https://github.com/tasomaniac/OpenLinkWith) Open the current webpage in a browser in another app! Translates for example google maps https urls to geo: urls
 
-##geo-services##
+## geo-services ##
 
 A Geo-Service receives a geografic coordinate from a Geo-Client and does something with it.
 
