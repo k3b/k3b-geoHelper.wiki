@@ -26,6 +26,8 @@ A Geo-Client can select a geografic coordinate  and ask a Geo-Service to do some
   * Select "View in external geo app"
   * => a list of geo-apps is shown
 * [Acastus Photon](https://github.com/gjedeer/Acastus) translates a postal adress to a geographic cordinate that can be shown in a map.
+* [LocationShare](https://github.com/pR0Ps/LocationShare) share your current location.
+* [OpenLinkWith](https://github.com/tasomaniac/OpenLinkWith) Open the current webpage in a browser in another app! Translates for example google maps https urls to geo: urls
 
 ##geo-services##
 
