@@ -46,3 +46,36 @@ A Geo-Service receives a geografic coordinate from a Geo-Client and does somethi
 * [wikijourney](https://github.com/wikijourney/wikijourney_app) show Wikipedia- and Wikivoyage-articles near selected geo-uri(using [k3b-geoHelper lib](https://github.com/k3b/k3b-geoHelper/)).
 * [Acastus Photon](https://github.com/gjedeer/Acastus) translates a postal adress to a geographic cordinate that can be shown in a map.
   * [Feature#2: Also works as a geo-picker](https://github.com/gjedeer/Acastus/issues/2)
+
+----
+
+Other geo-related apps (Thanks to [StickyDigit](https://github.com/StickyDigit) for contributing)
+
+## These are available at  [IzzyOnDroid F-Droid repo](https://apt.izzysoft.de/fdroid)
+
+[Mock my GPS](https://github.com/warren-bank/Android-Mock-Location)
+A mock GPS provider with bookmarks and a trip simulator.
+
+[OSMin](https://github.com/janbar/osmin)
+A navigation app with offline maps.
+
+## These are from [F-Droid](f-droid.org)
+
+[GMaps WV](https://gitlab.com/divested-mobile/maps) 
+A restricted WebView wrapper for accessing the web version of Google Maps.
+
+[My Position](https://github.com/gjedeer/mylocation)
+Location sharing app with multiple output formats.
+
+[GPSTest](https://github.com/barbeau/gpstest)
+A fairly comprehensive GPS toolkit.
+
+[StreetComplete](https://github.com/streetcomplete/StreetComplete)
+A very user friendly way to contribute to OpenStreetMap.
+
+[Vespucchi](https://github.com/MarcusWolschon/osmeditor4android)
+A very comprehensive OpenStreetMap editor.
+
+[Trail Sense](https://github.com/kylecorry31/Trail-Sense)
+Use your phone's sensors to assist with wilderness treks or survival situations.
+Can receive 'view' intent to lay down a beacon in the app.
