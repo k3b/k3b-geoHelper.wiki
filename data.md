@@ -9,10 +9,10 @@ This page is a full description of all dataformats that are supported by k3b-geo
 	* [point-of-interest](data#marker)
 * [dataformats](data#dataformats)
 	* [Geo uri](data#geo)
-	* [gpx-1.0 and gpx-1.1](data#gpx)
-	* [kml-2.2](data#kml)
+	* [gpx-1.0, gpx-1.1 and gpz](data#gpx)
+	* [kml-2.2 and kmz](data#kml)
 	* [wikimedia](data#wikimedia) that is used by web-apis of wikipedia and wikivoyage
-	* [poi](data#poi)
+	* [poi and poz](data#poi)
 * [Data Fields](data#data)
 	* [ll=lat,lon](data#ll) : Latitude(north), Longitude(east)
 	* [n=name](data#n) : name, title or caption of the point
@@ -47,10 +47,10 @@ A **<a name='marker'>point-of-interest</a>** or poi-marker usually has a
 There are several possible <a name='formats'>dataformats</a> that k3b-geoHelper can handle:
 
 * [geo uri](data#geo)-s
-* [gpx-1.0](data#gpx10) and [gpx-1.1](data#gpx) files
-* [kml-2.2](data#kml) files used by google
+* [gpx-1.0](data#gpx10) , [gpx-1.1](data#gpx) and [gpz](data#gpx) files or urls.
+* [kml-2.2](data#kml) and [kmz](data#kml) files or urls that are used by google
 * [wikimedia](data#wikimedia) that is used by web-apis of wikipedia and wikivoyage
-* [poi](data#poi) files, k3b-s internal xml format
+* [poi](data#poi) and [poz](data#poi) files or urls, k3b-s internal xml format
 
 Here is a short introduction of the supported formats. You can find a more detailed description in the [fields section](data#data).
 
@@ -101,7 +101,8 @@ See also: gero-uri junit-tests
 
 [gpx-1.0](http://www.topografix.com/GPX/1/0/) and [gpx-1.1](http://www.topografix.com/GPX/1/1/) is a
 standard xml fileformat to describe one ore more [geografic points of interest](data#marker).
-gpz means gpx in zip file.
+
+**gpz** or **.gpx.zip** means gpx in zip file that may also contain the referenced [Symbol images](#s). The Zip structure is inspired by the [kmz](https://developers.google.com/kml/documentation/kmzarchives) zip format.
 
 In general gpx xml looks like this:
 
@@ -119,7 +120,9 @@ See also gpx junit-regression-testdata
 ### <a name='kml'>kml-2.2</a> xml file format
 
 [kml](https://developers.google.com/kml/documentation/kmlreference?csw=1) is the xml fileformat that
-is used by google. kmz means kml in zip file.
+is used by google. 
+
+[.kmz](https://developers.google.com/kml/documentation/kmzarchives) or **.kml.zip** means kml in zip file that may also contain the referenced [Symbol images](#s).
 
 In general kml looks like this
 
@@ -136,11 +139,11 @@ See also kml junit-regression-testdata
 ### <a name='wikimedia'>wikimedia web-api-xml</a> file format
 
 This is the xml fileformat that
-is used by the web-apis of wikimedia, wikipedia, wikivoyage, ... .
+is used by the web-apis of wikimedia, [wikipedia, wikivoyage,](https://en.wikipedia.org/w/api.php) ... .
 
 Example: this query asks the german wikivoyage.org for entries around "Las Palmas, Gran Canaria"
 
-* https://de.wikivoyage.org/w/api.php?action=query&format=xml&prop=coordinates|info|pageimages&inprop=url&piprop=thumbnail&generator=geosearch&ggscoord=28.12722|-15.43139&ggsradius=10000&ggslimit=5&pilimit=5
+* https://de.wikivoyage.org/w/api.php?action=query&format=xml&prop=coordinates|info|pageimages|extracts&inprop=url&piprop=thumbnail&generator=geosearch&ggscoord=28.12722|-15.43139&ggsradius=10000&ggslimit=5&pilimit=5&exsentences=2&explaintext&exintro
 
 In general wikimedia looks like this
 
@@ -162,7 +165,8 @@ See also wikimedia junit-regression-testdata
 ### k3b-s internal <a name='poi'>poi</a> xml format
 
 The k3b-geoHelper internally uses its own **poi xml format** to define a [visible region](data#region) and to describe [poi-marker details](data#marker).
-poz means poi in zip file.
+
+**.poz** or **.poi.zip** means poi in zip file that may also contain the referenced [Symbol images](#s). The Zip structure is inspired by the [kmz](https://developers.google.com/kml/documentation/kmzarchives) zip format. 
 
 Most [geo uri](data#geo) parameters correspond to a xml-attribute with the same name.
 
