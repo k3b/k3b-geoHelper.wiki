@@ -35,6 +35,9 @@ A Geo-Service receives a geografic coordinate from a Geo-Client and does somethi
 
 * [OsmAnd](https://github.com/osmandapp/Osmand) navigation app: display a map near the selected coordinate.
   * support to view geo: and http-online-mapservices (i.e. http://maps.google.com)
+* [c:geo](http://www.cgeo.org/) geo caching app: 
+  * create a Waypoint or a user defined cache location
+  * show geocaches nearby
 * Google Maps app: display a map near the selected coordinate.
   * support to view geo: and http-online-mapservices (i.e. http://maps.google.com)
 * [LocationMapViewer](https://github.com/k3b/LocationMapViewer) show map near selected geo-uri (using [k3b-geoHelper lib](https://github.com/k3b/k3b-geoHelper/)).
