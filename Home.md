@@ -23,12 +23,13 @@ A j2se geo support library that is compatible with Android
 ## Purpose
 
 * parse/format [geo-uri-s](https://github.com/k3b/k3b-geoHelper/wiki/data#geo) and geoarea-uri-s .
-	* Example uri: geo:53,10?q=(Hamburg)&z=8 which is similar to
-		* https://maps.google.de/maps?q=loc:53.0,10.0(Hamburg)
-		* https://www.openstreetmap.org/?#map=8/53.0/10.0
-		* https://www.here.com/?map=53.0,10.0,8
-		* https://www.yandex.com/maps/?ll=10.0,53.0&z=8
+	* Example uri: geo:53,10?q=(Hamburg)&z=8
 	* Java examples [GeoUriTests.java](https://github.com/k3b/k3b-geoHelper/blob/master/k3b-geoHelper/src/test/java/de/k3b/geo/io/GeoUriTests.java)
+* parse http(s) urls from popular geo services. Examples: 
+	* google-maps: https://maps.google.de/maps?q=loc:53.0,10.0(Hamburg)
+	* openstreetmap: https://www.openstreetmap.org/?#map=8/53.0/10.0
+	* here: https://www.here.com/?map=53.0,10.0,8
+	* yandex: https://www.yandex.com/maps/?ll=10.0,53.0&z=8
 * read geo-points from or write to these file formats
 	* [gpx](https://github.com/k3b/k3b-geoHelper/wiki/data#gpx)
 	* [kml or kmz](https://github.com/k3b/k3b-geoHelper/wiki/data#kml)
