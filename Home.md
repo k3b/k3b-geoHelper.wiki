@@ -23,7 +23,7 @@ A j2se geo support library that is compatible with Android
 ## Purpose
 
 * parse/format [geo-uri-s](https://github.com/k3b/k3b-geoHelper/wiki/data#geo) and geoarea-uri-s .
-	* Example uri: geo:53,10?q=(Hamburg)&z=8
+	* Example uri: [geo:53,10?q=(Hamburg)&z=8](geo:53,10?q=(Hamburg)&z=8)
 	* Java examples [GeoUriTests.java](https://github.com/k3b/k3b-geoHelper/blob/master/k3b-geoHelper/src/test/java/de/k3b/geo/io/GeoUriTests.java)
 * read geo-points from or write to these file formats
 	* [gpx](https://github.com/k3b/k3b-geoHelper/wiki/data#gpx)
