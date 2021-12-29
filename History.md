@@ -1,6 +1,18 @@
 # History of k3b-geoHelper
 
-## v1.1.6 (not released yet)
+## v1.1.10
+
+* Bugfix: #7: "geo:0,0?q=Testgasse 13, 12345 Testhausen" resulted in geo:13,12345
+
+## v1.1.9
+
+* Support for fuzzy geo uri-s (without lat/lon but with Search expression)
+
+## v1.1.8
+
+* Bugfix npe
+
+## v1.1.7
 
 * #4: kml-import: Add symbol-support (<IconStyle><href>... + <Placemark><styleUrl>)
 * gpx-import: added Symbol (<sym>...</sym>)
