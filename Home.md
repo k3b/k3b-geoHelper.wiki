@@ -1,4 +1,4 @@
-#k3b-geoHelper v1.1.5 library
+#k3b-geoHelper v1.1.10 library
 
 A j2se geo support library that is compatible with Android
 
@@ -8,7 +8,7 @@ A j2se geo support library that is compatible with Android
   * [![GitHub release](https://img.shields.io/github/release/k3b/k3b-geoHelper.svg?maxAge=3600)](https://github.com/k3b/k3b-geoHelper/wiki/History)
 * Project
   * [Sourcecoderepository (git via github)](https://github.com/k3b/k3b-geoHelper/)
-  * [Api documentation (javadoc)](http://k3b.github.io/k3b-geoHelper/javadoc/index.html)
+  * [Api documentation (javadoc)](https://k3b.github.io/k3b-geoHelper/javadoc/index.html)
   * [Supported dataformats: ](https://github.com/k3b/k3b-geoHelper/wiki/data)
 * Last Release build 
   * [![Build Status](https://travis-ci.org/k3b/k3b-geoHelper.svg?branch=master)](https://travis-ci.org/k3b/k3b-geoHelper)
@@ -46,7 +46,7 @@ For more details see [supported data formats](https://github.com/k3b/k3b-geoHelp
 Add dependencies to local build.gradle
 
 	dependencies {
-		compile 'com.github.k3b:k3b-geoHelper:v1.1.5'
+		compile 'com.github.k3b:k3b-geoHelper:v1.1.10'
 	}
 
 ##Dependencies##
