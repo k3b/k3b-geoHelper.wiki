@@ -64,7 +64,6 @@ GEOClientActivity .java : wants to "view geo"
 					<!-- (2) GEOServiceActivity wants to process uri schema "geo:" -->
 					<data android:scheme="geo" />
 				</intent-filter>
-				</intent-filter>
 			</activity>
 		</application>
 	</manifest>
