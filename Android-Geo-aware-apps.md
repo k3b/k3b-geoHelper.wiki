@@ -28,6 +28,7 @@ A Geo-Client can select a geografic coordinate  and ask a Geo-Service to do some
 * [Acastus Photon](https://github.com/gjedeer/Acastus) translates a postal adress to a geographic cordinate that can be shown in a map.
 * [LocationShare](https://github.com/pR0Ps/LocationShare) share your current location.
 * [OpenLinkWith](https://github.com/tasomaniac/OpenLinkWith) Open the current webpage in a browser in another app! Translates for example google maps https urls to geo: urls
+* [AndroidGeo2ArticlesMap show wikipedia articles in map](https://github.com/k3b/AndroidGeo2ArticlesMap): Find articles from wikipedia/wikivoyage near given geographic location to be displayed in an interactive map through a generated kmz file that can be displayed via [LocationMapViewer](https://github.com/k3b/LocationMapViewer)
 
 ## geo-services ##
 
