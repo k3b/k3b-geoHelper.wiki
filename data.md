@@ -78,7 +78,7 @@ there are some k3b-geoHelper-specific additions to the format. For a complete li
 * it **can** be url-encoded, but it is not neccessary.
 * it **must** be url-encoded if the field contain url-special-chars **?** or **&**
 
-In other words
+Examples that the lib can parse:
 
 * geo:...&d=hello+world&...and
 * geo:...&d=hello%20world&.. are valid geo uris while
