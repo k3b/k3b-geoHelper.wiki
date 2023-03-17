@@ -154,6 +154,36 @@ In general wikimedia looks like this
 		</page>
 	</pages></query></api>
 
+---
+
+Wikidata is slightly different 
+
+Example: this query asks wikidata.org for entries around the greek island of "Rhodos"
+
+* https://www.wikidata.org/w/api.php?action=query&format=xml&prop=entityterms|coordinates|info&inprop=url&generator=geosearch&ggscoord=36.45284|28.22016&ggsradius=10000&ggslimit=25
+
+The answer looks like this
+
+	<api ...><query><pages>
+		<page _idx="34777" pageid="34777" ns="0" title="Q31833" ... >
+			<entityterms>
+				<label>
+					<term>Aquarium of Rhodes</term>
+				</label>
+				<description>
+					<term>
+					research centre, aquarium and museum in Rhodes, Greece
+					</term>
+				</description>
+			</entityterms>
+			<coordinates>
+				<co lat="36.4571" lon="28.2207" primary="" globe="earth"/>
+			</coordinates>
+		</page>
+	</pages></query></api>
+
+---
+
 k3b-geoHelper will extract a poi-marker for every **page** element.
 
 For a complete list see [fields section](data#data).
@@ -223,6 +253,7 @@ note: GoogleMaps on android only understands "[geo:](data#geo)0,0?q=..."
 * [&lt;gpx](data#gpx)>...&lt;name>name&lt;/name>...
 * [&lt;kml](data#kml)>...&lt;name>name&lt;/name>...
 * [wikimedia: &lt;page](data#wikimedia) title='name' ...> ... 
+* [wikidata: ](data#wikimedia)&lt;page>&lt;entityterms>&lt;label>&lt;term>name&lt;/term>...
 * [&lt;poi](data#poi) n='Name of the point' ... />
 * java 
   * [java.lang.String IGeoPointInfo#getName()](http://static.javadoc.io/com.github.k3b/k3b-geoHelper/1.1.5/de/k3b/geo/api/IGeoPointInfo.html#getName())
@@ -242,6 +273,7 @@ note: GoogleMaps on android only understands "[geo:](data#geo)0,0?q=179.345,-86.
 * [&lt;gpx](data#gpx)>...&lt;description>Some Text that describes the point&lt;/description>...
 * [&lt;kml](data#kml)>...&lt;description>Some Text that describes the point&lt;/description>...
 * [wikimedia: &lt;page](data#wikimedia)>...&lt;extract>Some Text that describes the point&lt;/extract>...
+* [wikidata: ](data#wikimedia)&lt;page>&lt;entityterms>&lt;description>&lt;term>Some Text that describes the point&lt;/term>...
 * [&lt;poi](data#poi) d='Some Text that describes the point' ... />
 * [&lt;poi](data#poi) >&lt;d>Some Text that describes the point&lt;/d>&lt;/poi>
 
