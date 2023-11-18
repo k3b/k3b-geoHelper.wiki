@@ -54,7 +54,7 @@ A Geo-Service receives a geografic coordinate from a Geo-Client and does somethi
 * Google Maps app: display a map near the selected coordinate.
   * support to view geo: and http-online-mapservices (i.e. http://maps.google.com)
 * [LocationMapViewer](https://github.com/k3b/LocationMapViewer) show map near selected [geo-uri](https://github.com/k3b/k3b-geoHelper/wiki/data#geo) (using [k3b-geoHelper lib](https://github.com/k3b/k3b-geoHelper/)).
-  * [Download](https://f-droid.org/en/packages/de.k3b.android.locationMapViewer/) (0.3.8.210702(10), 0.5 MB / 7/2021 Android-4.1ff)
+  * [Download](https://f-droid.org/en/packages/de.k3b.android.locationMapViewer/) (0.3.8.210702(10), 0.5 MB, 7/2021 Android-4.1ff)
   * support pick geo:
     * [#10: support to view http-online-mapservices (i.e. http://maps.google.com)](https://github.com/k3b/LocationMapViewer/issues/10)
   * display [gpx](https://github.com/k3b/k3b-geoHelper/wiki/data#gpx)/[kml/kmz](https://github.com/k3b/k3b-geoHelper/wiki/data#kml) files (i.e. from [AndroidGeo2ArticlesMap Show wikipedia articles in map](https://github.com/k3b/AndroidGeo2ArticlesMap))
