@@ -1,6 +1,6 @@
 #k3b-geoHelper v1.1.10 library
 
-A j2se geo support library that is compatible with Android
+A j2se geo support library that is compatible with Android 2.3 (api 9) or later
 
 ## Status
 
