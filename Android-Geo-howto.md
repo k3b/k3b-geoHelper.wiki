@@ -13,6 +13,8 @@
   * the intenet-s geo-uri is parsed 
   * and processed (i.e. displayed in a map)
 
+Note: Instead of ACTION_VIEW (to view something on the screen) you can also use ACTION_SEND if you want to share/process a shared location (i.e. to be send as email/sms).
+
 GEOClientActivity .java : wants to "view geo"
 
 
